@@ -3,14 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Get MotorMate</title>
+  <title>MotorMate: Mileage Tracker</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: linear-gradient(160deg, #0f172a, #064e3b);
+    }
+    main {
+      width: 100%;
+      max-width: 380px;
+      background: #fff;
+      color: #0f172a;
+      border-radius: 24px;
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,.35);
+    }
+    img { width: 96px; height: 96px; border-radius: 22px; }
+    h1 { margin-top: 16px; font-size: 28px; }
+    p { margin-top: 8px; color: #475569; }
+    ul { list-style: none; margin: 24px 0; text-align: left; }
+    li { background: #f1f5f9; border-radius: 12px; padding: 12px 14px; margin-top: 10px; }
+    a {
+      display: block;
+      padding: 16px;
+      border-radius: 14px;
+      background: #01875f;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a:active { transform: scale(.98); }
+  </style>
 </head>
-<body style="font-family:sans-serif;text-align:center;padding:60px 20px">
-  <h1>MotorMate</h1>
-  <p>Track mileage, fuel costs and services.</p>
-  <a href="https://play.google.com/store/apps/details?id=com.motormate"
-     style="display:inline-block;padding:16px 28px;background:#01875f;color:#fff;border-radius:8px;text-decoration:none">
-    Get it on Google Play
-  </a>
+<body>
+  <main>
+    <img src="https://play-lh.googleusercontent.com/RyO1vU3MYKA_8pDKXZ9H8hfXlTsx7hKFAvhtWG-bKbe-FnN6qd9bkBa2AE6wpVNbDeLTjphs6ahcx4_cB_vEvg=w240-h480" alt="MotorMate icon">
+    <h1>MotorMate</h1>
+    <p>Manage your vehicle smarter</p>
+    <ul>
+      <li>⛽ Track mileage and fuel expenses</li>
+      <li>🔧 Service and renewal reminders</li>
+      <li>🗺️ Trip cost calculator</li>
+    </ul>
+    <a href="https://play.google.com/store/apps/details?id=com.motormate">Get it on Google Play</a>
+  </main>
 </body>
 </html>
